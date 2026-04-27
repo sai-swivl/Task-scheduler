@@ -1,0 +1,13 @@
+# Debug images
+debug-sticky*.jpg
+
+# Large screenshot assets
+screenshots/
+uploads/
+
+# Standalone bundle (regenerate from source)
+Task Scheduler (Standalone).html
+Task Scheduler.bundle-src.html
+
+# macOS
+.DS_Store
